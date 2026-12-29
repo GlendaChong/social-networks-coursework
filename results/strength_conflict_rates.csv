@@ -1,0 +1,208 @@
+group,pairs,strength,model,runs,real_rate,random_mean,random_low,random_high,p_value
+1946-2012,all,strong,Degrees kept,200,0.0081,0.0028,0.0027,0.003,0.005
+1946-2012,all,weak,Degrees kept,200,0.0221,0.0122,0.0112,0.0134,0.005
+1946-2012,all,gap,Degrees kept,200,0.014,0.0094,0.0084,0.0107,0.005
+1946-2012,same region,strong,Degrees kept,200,0.0083,0.002,0.0016,0.0024,0.005
+1946-2012,same region,weak,Degrees kept,200,0.0251,0.0113,0.0094,0.0138,0.005
+1946-2012,same region,gap,Degrees kept,200,0.0168,0.0093,0.0074,0.0116,0.005
+1946-2012,different regions,strong,Degrees kept,200,0.0063,0.0033,0.003,0.0035,0.005
+1946-2012,different regions,weak,Degrees kept,200,0.0154,0.0128,0.011,0.0145,0.005
+1946-2012,different regions,gap,Degrees kept,200,0.0092,0.0095,0.0078,0.0113,0.6716
+1946-2012,all,strong,Regions kept,200,0.0081,0.0076,0.0076,0.0077,0.005
+1946-2012,all,weak,Regions kept,200,0.0221,0.0211,0.0201,0.022,0.0299
+1946-2012,all,gap,Regions kept,200,0.014,0.0134,0.0125,0.0144,0.3333
+1946-2012,same region,strong,Regions kept,200,0.0083,0.0076,0.0075,0.0077,0.005
+1946-2012,same region,weak,Regions kept,200,0.0251,0.0243,0.0229,0.0255,0.2338
+1946-2012,same region,gap,Regions kept,200,0.0168,0.0167,0.0154,0.0179,0.9303
+1946-2012,different regions,strong,Regions kept,200,0.0063,0.0082,0.0078,0.0085,0.005
+1946-2012,different regions,weak,Regions kept,200,0.0154,0.0141,0.013,0.0153,0.0348
+1946-2012,different regions,gap,Regions kept,200,0.0092,0.0059,0.0047,0.0073,0.005
+1946-2012,all,strong,Signs shuffled,1000,0.0081,0.0506,0.0498,0.0514,0.001
+1946-2012,all,weak,Signs shuffled,1000,0.0221,0.1031,0.0987,0.1073,0.001
+1946-2012,all,gap,Signs shuffled,1000,0.014,0.0525,0.048,0.0568,0.001
+1946-2012,same region,strong,Signs shuffled,1000,0.0083,0.0546,0.0535,0.0556,0.001
+1946-2012,same region,weak,Signs shuffled,1000,0.0251,0.102,0.0951,0.1085,0.001
+1946-2012,same region,gap,Signs shuffled,1000,0.0168,0.0474,0.0404,0.0537,0.001
+1946-2012,different regions,strong,Signs shuffled,1000,0.0063,0.0238,0.0214,0.0264,0.001
+1946-2012,different regions,weak,Signs shuffled,1000,0.0154,0.1049,0.0963,0.1139,0.001
+1946-2012,different regions,gap,Signs shuffled,1000,0.0092,0.0811,0.0724,0.0906,0.001
+1946-1991,all,strong,Degrees kept,200,0.0094,0.0038,0.0035,0.0041,0.005
+1946-1991,all,weak,Degrees kept,200,0.0202,0.0135,0.0123,0.0152,0.005
+1946-1991,all,gap,Degrees kept,200,0.0108,0.0097,0.0085,0.0114,0.1692
+1946-1991,same region,strong,Degrees kept,200,0.0099,0.0027,0.0022,0.0035,0.005
+1946-1991,same region,weak,Degrees kept,200,0.0234,0.0117,0.0092,0.0144,0.005
+1946-1991,same region,gap,Degrees kept,200,0.0134,0.0089,0.0063,0.0119,0.005
+1946-1991,different regions,strong,Degrees kept,200,0.0054,0.0044,0.0041,0.0048,0.005
+1946-1991,different regions,weak,Degrees kept,200,0.0133,0.0148,0.0125,0.0172,0.209
+1946-1991,different regions,gap,Degrees kept,200,0.0079,0.0104,0.0081,0.0127,0.0448
+1946-1991,all,strong,Regions kept,200,0.0094,0.0099,0.0098,0.01,0.005
+1946-1991,all,weak,Regions kept,200,0.0202,0.022,0.0207,0.0234,0.01
+1946-1991,all,gap,Regions kept,200,0.0108,0.0122,0.0108,0.0135,0.0547
+1946-1991,same region,strong,Regions kept,200,0.0099,0.0099,0.0098,0.01,0.8308
+1946-1991,same region,weak,Regions kept,200,0.0234,0.0252,0.0235,0.0269,0.0448
+1946-1991,same region,gap,Regions kept,200,0.0134,0.0153,0.0135,0.0169,0.0448
+1946-1991,different regions,strong,Regions kept,200,0.0054,0.0095,0.0089,0.01,0.005
+1946-1991,different regions,weak,Regions kept,200,0.0133,0.0152,0.0136,0.0168,0.0299
+1946-1991,different regions,gap,Regions kept,200,0.0079,0.0057,0.0041,0.0074,0.0398
+1946-1991,all,strong,Signs shuffled,1000,0.0094,0.0602,0.0589,0.0614,0.001
+1946-1991,all,weak,Signs shuffled,1000,0.0202,0.1152,0.1093,0.1211,0.001
+1946-1991,all,gap,Signs shuffled,1000,0.0108,0.0551,0.049,0.0611,0.001
+1946-1991,same region,strong,Signs shuffled,1000,0.0099,0.0655,0.0639,0.0672,0.001
+1946-1991,same region,weak,Signs shuffled,1000,0.0234,0.1213,0.111,0.1309,0.001
+1946-1991,same region,gap,Signs shuffled,1000,0.0134,0.0558,0.0451,0.0657,0.001
+1946-1991,different regions,strong,Signs shuffled,1000,0.0054,0.0278,0.0239,0.0316,0.001
+1946-1991,different regions,weak,Signs shuffled,1000,0.0133,0.1052,0.0938,0.1174,0.001
+1946-1991,different regions,gap,Signs shuffled,1000,0.0079,0.0774,0.066,0.09,0.001
+1992-2012,all,strong,Degrees kept,200,0.0069,0.002,0.0018,0.0021,0.005
+1992-2012,all,weak,Degrees kept,200,0.0259,0.0096,0.0079,0.0114,0.005
+1992-2012,all,gap,Degrees kept,200,0.019,0.0076,0.006,0.0095,0.005
+1992-2012,same region,strong,Degrees kept,200,0.0069,0.0013,0.0009,0.0017,0.005
+1992-2012,same region,weak,Degrees kept,200,0.0286,0.0101,0.0068,0.0132,0.005
+1992-2012,same region,gap,Degrees kept,200,0.0217,0.0089,0.0057,0.0119,0.005
+1992-2012,different regions,strong,Degrees kept,200,0.0071,0.0023,0.0021,0.0026,0.005
+1992-2012,different regions,weak,Degrees kept,200,0.0199,0.0094,0.0074,0.0117,0.005
+1992-2012,different regions,gap,Degrees kept,200,0.0129,0.0071,0.0051,0.0094,0.005
+1992-2012,all,strong,Regions kept,200,0.0069,0.0056,0.0056,0.0057,0.005
+1992-2012,all,weak,Regions kept,200,0.0259,0.0191,0.0176,0.0208,0.005
+1992-2012,all,gap,Regions kept,200,0.019,0.0134,0.0119,0.0153,0.005
+1992-2012,same region,strong,Regions kept,200,0.0069,0.0055,0.0054,0.0056,0.005
+1992-2012,same region,weak,Regions kept,200,0.0286,0.0224,0.0204,0.0246,0.005
+1992-2012,same region,gap,Regions kept,200,0.0217,0.0169,0.0149,0.019,0.005
+1992-2012,different regions,strong,Regions kept,200,0.0071,0.0069,0.0065,0.0073,0.3333
+1992-2012,different regions,weak,Regions kept,200,0.0199,0.0116,0.0098,0.0137,0.005
+1992-2012,different regions,gap,Regions kept,200,0.0129,0.0047,0.0028,0.0069,0.005
+1992-2012,all,strong,Signs shuffled,1000,0.0069,0.0422,0.0411,0.0433,0.001
+1992-2012,all,weak,Signs shuffled,1000,0.0259,0.0794,0.0742,0.0844,0.001
+1992-2012,all,gap,Signs shuffled,1000,0.019,0.0371,0.0318,0.0424,0.001
+1992-2012,same region,strong,Signs shuffled,1000,0.0069,0.0453,0.0438,0.0467,0.001
+1992-2012,same region,weak,Signs shuffled,1000,0.0286,0.0644,0.0561,0.0728,0.001
+1992-2012,same region,gap,Signs shuffled,1000,0.0217,0.0191,0.0105,0.0278,0.5884
+1992-2012,different regions,strong,Signs shuffled,1000,0.0071,0.0197,0.0164,0.0231,0.001
+1992-2012,different regions,weak,Signs shuffled,1000,0.0199,0.1045,0.0913,0.1186,0.001
+1992-2012,different regions,gap,Signs shuffled,1000,0.0129,0.0848,0.0708,0.0993,0.001
+Without Rio Pact,all,strong,Degrees kept,200,0.0128,0.0059,0.0055,0.0063,0.005
+Without Rio Pact,all,weak,Degrees kept,200,0.022,0.0112,0.0099,0.0124,0.005
+Without Rio Pact,all,gap,Degrees kept,200,0.0093,0.0053,0.004,0.0064,0.005
+Without Rio Pact,same region,strong,Degrees kept,200,0.0135,0.0055,0.0048,0.0065,0.005
+Without Rio Pact,same region,weak,Degrees kept,200,0.025,0.011,0.0086,0.0131,0.005
+Without Rio Pact,same region,gap,Degrees kept,200,0.0116,0.0055,0.0028,0.0078,0.005
+Without Rio Pact,different regions,strong,Degrees kept,200,0.0103,0.0061,0.0056,0.0066,0.005
+Without Rio Pact,different regions,weak,Degrees kept,200,0.0154,0.0113,0.0098,0.0129,0.005
+Without Rio Pact,different regions,gap,Degrees kept,200,0.0052,0.0052,0.0037,0.0067,0.9652
+Without Rio Pact,all,strong,Signs shuffled,1000,0.0128,0.0907,0.0892,0.092,0.001
+Without Rio Pact,all,weak,Signs shuffled,1000,0.022,0.1007,0.0963,0.1048,0.001
+Without Rio Pact,all,gap,Signs shuffled,1000,0.0093,0.01,0.0055,0.0144,0.7343
+Without Rio Pact,same region,strong,Signs shuffled,1000,0.0135,0.0979,0.0956,0.1002,0.001
+Without Rio Pact,same region,weak,Signs shuffled,1000,0.025,0.0996,0.0929,0.1069,0.001
+Without Rio Pact,same region,gap,Signs shuffled,1000,0.0116,0.0017,-0.0055,0.0091,0.006
+Without Rio Pact,different regions,strong,Signs shuffled,1000,0.0103,0.0697,0.0645,0.0746,0.001
+Without Rio Pact,different regions,weak,Signs shuffled,1000,0.0154,0.1025,0.0942,0.1109,0.001
+Without Rio Pact,different regions,gap,Signs shuffled,1000,0.0052,0.0329,0.0229,0.0433,0.001
+Without Arab League,all,strong,Degrees kept,200,0.0071,0.0018,0.0016,0.002,0.005
+Without Arab League,all,weak,Degrees kept,200,0.0291,0.0161,0.0139,0.0178,0.005
+Without Arab League,all,gap,Degrees kept,200,0.022,0.0143,0.0121,0.0161,0.005
+Without Arab League,same region,strong,Degrees kept,200,0.0071,0.0011,0.0008,0.0014,0.005
+Without Arab League,same region,weak,Degrees kept,200,0.0274,0.0102,0.0071,0.014,0.005
+Without Arab League,same region,gap,Degrees kept,200,0.0203,0.0091,0.0059,0.0128,0.005
+Without Arab League,different regions,strong,Degrees kept,200,0.0067,0.0023,0.0021,0.0025,0.005
+Without Arab League,different regions,weak,Degrees kept,200,0.0322,0.0215,0.0169,0.0247,0.005
+Without Arab League,different regions,gap,Degrees kept,200,0.0255,0.0191,0.0146,0.0224,0.005
+Without Arab League,all,strong,Signs shuffled,1000,0.0071,0.0576,0.0566,0.0586,0.001
+Without Arab League,all,weak,Signs shuffled,1000,0.0291,0.1604,0.1518,0.1695,0.001
+Without Arab League,all,gap,Signs shuffled,1000,0.022,0.1029,0.0941,0.1117,0.001
+Without Arab League,same region,strong,Signs shuffled,1000,0.0071,0.0622,0.0608,0.0634,0.001
+Without Arab League,same region,weak,Signs shuffled,1000,0.0274,0.1887,0.1739,0.2031,0.001
+Without Arab League,same region,gap,Signs shuffled,1000,0.0203,0.1266,0.1116,0.1409,0.001
+Without Arab League,different regions,strong,Signs shuffled,1000,0.0067,0.0262,0.0234,0.0289,0.001
+Without Arab League,different regions,weak,Signs shuffled,1000,0.0322,0.1132,0.1004,0.1259,0.001
+Without Arab League,different regions,gap,Signs shuffled,1000,0.0255,0.087,0.0745,0.0999,0.001
+Without NATO and WEU,all,strong,Degrees kept,200,0.0086,0.0023,0.0021,0.0025,0.005
+Without NATO and WEU,all,weak,Degrees kept,200,0.022,0.0129,0.0117,0.014,0.005
+Without NATO and WEU,all,gap,Degrees kept,200,0.0134,0.0106,0.0095,0.0117,0.005
+Without NATO and WEU,same region,strong,Degrees kept,200,0.0088,0.0014,0.0011,0.0017,0.005
+Without NATO and WEU,same region,weak,Degrees kept,200,0.025,0.0116,0.0096,0.0137,0.005
+Without NATO and WEU,same region,gap,Degrees kept,200,0.0162,0.0102,0.0081,0.0124,0.005
+Without NATO and WEU,different regions,strong,Degrees kept,200,0.0026,0.003,0.0027,0.0032,0.01
+Without NATO and WEU,different regions,weak,Degrees kept,200,0.016,0.0135,0.0122,0.0153,0.01
+Without NATO and WEU,different regions,gap,Degrees kept,200,0.0134,0.0106,0.009,0.0122,0.005
+Without NATO and WEU,all,strong,Signs shuffled,1000,0.0086,0.0612,0.0602,0.0622,0.001
+Without NATO and WEU,all,weak,Signs shuffled,1000,0.022,0.1059,0.1017,0.1102,0.001
+Without NATO and WEU,all,gap,Signs shuffled,1000,0.0134,0.0446,0.0401,0.049,0.001
+Without NATO and WEU,same region,strong,Signs shuffled,1000,0.0088,0.0639,0.0627,0.065,0.001
+Without NATO and WEU,same region,weak,Signs shuffled,1000,0.025,0.1024,0.0952,0.1094,0.001
+Without NATO and WEU,same region,gap,Signs shuffled,1000,0.0162,0.0386,0.0311,0.0459,0.001
+Without NATO and WEU,different regions,strong,Signs shuffled,1000,0.0026,0.0204,0.017,0.024,0.001
+Without NATO and WEU,different regions,weak,Signs shuffled,1000,0.016,0.1113,0.1028,0.1201,0.001
+Without NATO and WEU,different regions,gap,Signs shuffled,1000,0.0134,0.0909,0.0814,0.1003,0.001
+Without ECOWAS,all,strong,Degrees kept,200,0.0081,0.0031,0.0029,0.0032,0.005
+Without ECOWAS,all,weak,Degrees kept,200,0.0264,0.0147,0.0134,0.0164,0.005
+Without ECOWAS,all,gap,Degrees kept,200,0.0183,0.0117,0.0104,0.0132,0.005
+Without ECOWAS,same region,strong,Degrees kept,200,0.0083,0.002,0.0017,0.0023,0.005
+Without ECOWAS,same region,weak,Degrees kept,200,0.0314,0.015,0.0122,0.0182,0.005
+Without ECOWAS,same region,gap,Degrees kept,200,0.0231,0.013,0.0102,0.0161,0.005
+Without ECOWAS,different regions,strong,Degrees kept,200,0.0063,0.0038,0.0035,0.0041,0.005
+Without ECOWAS,different regions,weak,Degrees kept,200,0.0167,0.0146,0.0129,0.0163,0.0299
+Without ECOWAS,different regions,gap,Degrees kept,200,0.0104,0.0108,0.0091,0.0126,0.6915
+Without ECOWAS,all,strong,Signs shuffled,1000,0.0081,0.0546,0.0537,0.0554,0.001
+Without ECOWAS,all,weak,Signs shuffled,1000,0.0264,0.0984,0.0945,0.1022,0.001
+Without ECOWAS,all,gap,Signs shuffled,1000,0.0183,0.0438,0.0397,0.0477,0.001
+Without ECOWAS,same region,strong,Signs shuffled,1000,0.0083,0.0591,0.0579,0.0603,0.001
+Without ECOWAS,same region,weak,Signs shuffled,1000,0.0314,0.0846,0.0778,0.0912,0.001
+Without ECOWAS,same region,gap,Signs shuffled,1000,0.0231,0.0255,0.0186,0.0323,0.4845
+Without ECOWAS,different regions,strong,Signs shuffled,1000,0.0063,0.0257,0.0228,0.0285,0.001
+Without ECOWAS,different regions,weak,Signs shuffled,1000,0.0167,0.1175,0.1082,0.1277,0.001
+Without ECOWAS,different regions,gap,Signs shuffled,1000,0.0104,0.0919,0.082,0.1024,0.001
+Without Post-Soviet pacts,all,strong,Degrees kept,200,0.0077,0.0027,0.0026,0.0029,0.005
+Without Post-Soviet pacts,all,weak,Degrees kept,200,0.022,0.012,0.011,0.0131,0.005
+Without Post-Soviet pacts,all,gap,Degrees kept,200,0.0143,0.0093,0.0083,0.0104,0.005
+Without Post-Soviet pacts,same region,strong,Degrees kept,200,0.0078,0.0019,0.0015,0.0023,0.005
+Without Post-Soviet pacts,same region,weak,Degrees kept,200,0.025,0.0112,0.0089,0.0134,0.005
+Without Post-Soviet pacts,same region,gap,Degrees kept,200,0.0172,0.0093,0.0069,0.0115,0.005
+Without Post-Soviet pacts,different regions,strong,Degrees kept,200,0.0066,0.0032,0.003,0.0034,0.005
+Without Post-Soviet pacts,different regions,weak,Degrees kept,200,0.0153,0.0125,0.011,0.0142,0.005
+Without Post-Soviet pacts,different regions,gap,Degrees kept,200,0.0086,0.0093,0.0078,0.0108,0.4527
+Without Post-Soviet pacts,all,strong,Signs shuffled,1000,0.0077,0.0517,0.0509,0.0525,0.001
+Without Post-Soviet pacts,all,weak,Signs shuffled,1000,0.022,0.1035,0.0992,0.1078,0.001
+Without Post-Soviet pacts,all,gap,Signs shuffled,1000,0.0143,0.0517,0.0475,0.0561,0.001
+Without Post-Soviet pacts,same region,strong,Signs shuffled,1000,0.0078,0.0558,0.0548,0.0568,0.001
+Without Post-Soviet pacts,same region,weak,Signs shuffled,1000,0.025,0.104,0.0967,0.1114,0.001
+Without Post-Soviet pacts,same region,gap,Signs shuffled,1000,0.0172,0.0481,0.041,0.0554,0.001
+Without Post-Soviet pacts,different regions,strong,Signs shuffled,1000,0.0066,0.0232,0.0206,0.0259,0.001
+Without Post-Soviet pacts,different regions,weak,Signs shuffled,1000,0.0153,0.1027,0.0946,0.1114,0.001
+Without Post-Soviet pacts,different regions,gap,Signs shuffled,1000,0.0086,0.0795,0.0706,0.0886,0.001
+Without Warsaw Pact,all,strong,Degrees kept,200,0.0081,0.0028,0.0026,0.003,0.005
+Without Warsaw Pact,all,weak,Degrees kept,200,0.0221,0.0122,0.0112,0.0134,0.005
+Without Warsaw Pact,all,gap,Degrees kept,200,0.014,0.0094,0.0084,0.0106,0.005
+Without Warsaw Pact,same region,strong,Degrees kept,200,0.0083,0.002,0.0016,0.0024,0.005
+Without Warsaw Pact,same region,weak,Degrees kept,200,0.0251,0.0112,0.0091,0.0135,0.005
+Without Warsaw Pact,same region,gap,Degrees kept,200,0.0168,0.0092,0.0071,0.0113,0.005
+Without Warsaw Pact,different regions,strong,Degrees kept,200,0.0063,0.0032,0.0031,0.0035,0.005
+Without Warsaw Pact,different regions,weak,Degrees kept,200,0.0154,0.0128,0.0115,0.0145,0.0149
+Without Warsaw Pact,different regions,gap,Degrees kept,200,0.0092,0.0096,0.0082,0.0113,0.6517
+Without Warsaw Pact,all,strong,Signs shuffled,1000,0.0081,0.0507,0.0499,0.0515,0.001
+Without Warsaw Pact,all,weak,Signs shuffled,1000,0.0221,0.1031,0.0988,0.1074,0.001
+Without Warsaw Pact,all,gap,Signs shuffled,1000,0.014,0.0524,0.0481,0.0567,0.001
+Without Warsaw Pact,same region,strong,Signs shuffled,1000,0.0083,0.0547,0.0536,0.0558,0.001
+Without Warsaw Pact,same region,weak,Signs shuffled,1000,0.0251,0.1021,0.0952,0.1092,0.001
+Without Warsaw Pact,same region,gap,Signs shuffled,1000,0.0168,0.0474,0.0407,0.0544,0.001
+Without Warsaw Pact,different regions,strong,Signs shuffled,1000,0.0063,0.024,0.0214,0.0268,0.001
+Without Warsaw Pact,different regions,weak,Signs shuffled,1000,0.0154,0.1047,0.0962,0.1136,0.001
+Without Warsaw Pact,different regions,gap,Signs shuffled,1000,0.0092,0.0807,0.0718,0.0901,0.001
+Without All six,all,strong,Degrees kept,200,0.0149,0.0064,0.0053,0.0075,0.005
+Without All six,all,weak,Degrees kept,200,0.0388,0.0201,0.0166,0.0232,0.005
+Without All six,all,gap,Degrees kept,200,0.024,0.0137,0.0103,0.0165,0.005
+Without All six,same region,strong,Degrees kept,200,0.0147,0.0035,0.0021,0.0051,0.005
+Without All six,same region,weak,Degrees kept,200,0.0495,0.0197,0.0126,0.0272,0.005
+Without All six,same region,gap,Degrees kept,200,0.0349,0.0162,0.0088,0.0239,0.005
+Without All six,different regions,strong,Degrees kept,200,0.0162,0.0078,0.0063,0.0094,0.005
+Without All six,different regions,weak,Degrees kept,200,0.0296,0.0203,0.0163,0.0244,0.005
+Without All six,different regions,gap,Degrees kept,200,0.0133,0.0125,0.0083,0.0166,0.6766
+Without All six,all,strong,Signs shuffled,1000,0.0149,0.1671,0.1603,0.1735,0.001
+Without All six,all,weak,Signs shuffled,1000,0.0388,0.1406,0.133,0.1481,0.001
+Without All six,all,gap,Signs shuffled,1000,0.024,-0.0264,-0.0366,-0.0161,0.001
+Without All six,same region,strong,Signs shuffled,1000,0.0147,0.1992,0.1897,0.2087,0.001
+Without All six,same region,weak,Signs shuffled,1000,0.0495,0.1556,0.1412,0.1706,0.001
+Without All six,same region,gap,Signs shuffled,1000,0.0349,-0.0435,-0.0618,-0.026,0.001
+Without All six,different regions,strong,Signs shuffled,1000,0.0162,0.0679,0.0577,0.0783,0.001
+Without All six,different regions,weak,Signs shuffled,1000,0.0296,0.1274,0.1149,0.1398,0.001
+Without All six,different regions,gap,Signs shuffled,1000,0.0133,0.0595,0.0425,0.0759,0.001
