@@ -1,0 +1,4 @@
+model,runs,real_share,random_mean,random_low,random_high,p_value
+Signs shuffled,1000,0.972,0.8623,0.8604,0.8642,0.001
+Degrees kept,200,0.972,0.9614,0.96,0.9632,0.005
+Regions kept,200,0.972,0.9706,0.9703,0.9709,0.005
