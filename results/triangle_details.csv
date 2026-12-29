@@ -1,0 +1,208 @@
+group,measure,model,runs,real_share,random_mean,random_low,random_high,p_value
+1946-2012,Balanced,Signs shuffled,1000,0.972,0.8623,0.8604,0.8642,0.001
+1946-2012,+++,Signs shuffled,1000,0.9629,0.8538,0.8517,0.856,0.001
+1946-2012,++-,Signs shuffled,1000,0.0276,0.1375,0.1356,0.1394,0.001
+1946-2012,+--,Signs shuffled,1000,0.0091,0.0085,0.0081,0.0088,0.002
+1946-2012,---,Signs shuffled,1000,0.0004,0.0002,0.0002,0.0002,0.001
+1946-2012,Conflict balanced,Signs shuffled,1000,0.2477,0.058,0.0559,0.06,0.001
+1946-2012,Weakly balanced,Signs shuffled,1000,0.9724,0.8625,0.8606,0.8644,0.001
+1946-2012,Number of triangles,Signs shuffled,1000,358651.0,358651.0,358651.0,358651.0,1.0
+1946-2012,Number of ++-,Signs shuffled,1000,9886.0,49324.469,48631.85,49990.225,0.001
+1946-2012,Balanced,Degrees kept,200,0.972,0.9614,0.96,0.9632,0.005
+1946-2012,+++,Degrees kept,200,0.9629,0.9537,0.9522,0.9555,0.005
+1946-2012,++-,Degrees kept,200,0.0276,0.0367,0.0351,0.0383,0.005
+1946-2012,+--,Degrees kept,200,0.0091,0.0077,0.0072,0.0083,0.005
+1946-2012,---,Degrees kept,200,0.0004,0.0019,0.0017,0.0021,0.005
+1946-2012,Conflict balanced,Degrees kept,200,0.2477,0.1731,0.1586,0.187,0.005
+1946-2012,Weakly balanced,Degrees kept,200,0.9724,0.9633,0.9617,0.9649,0.005
+1946-2012,Number of triangles,Degrees kept,200,358651.0,106944.8,106491.1,107386.25,0.005
+1946-2012,Number of ++-,Degrees kept,200,9886.0,3928.39,3746.55,4097.1,0.005
+1946-2012,Balanced,Regions kept,200,0.972,0.9706,0.9703,0.9709,0.005
+1946-2012,+++,Regions kept,200,0.9629,0.9627,0.9625,0.9631,0.2488
+1946-2012,++-,Regions kept,200,0.0276,0.0286,0.0283,0.0289,0.005
+1946-2012,+--,Regions kept,200,0.0091,0.0079,0.0077,0.008,0.005
+1946-2012,---,Regions kept,200,0.0004,0.0008,0.0007,0.0008,0.005
+1946-2012,Conflict balanced,Regions kept,200,0.2477,0.2156,0.2114,0.2205,0.005
+1946-2012,Weakly balanced,Regions kept,200,0.9724,0.9714,0.9711,0.9717,0.005
+1946-2012,Number of triangles,Regions kept,200,358651.0,333764.335,333572.475,333978.1,0.005
+1946-2012,Number of ++-,Regions kept,200,9886.0,9557.52,9456.925,9659.1,0.005
+1946-1991,Balanced,Signs shuffled,1000,0.9674,0.8396,0.8369,0.8424,0.001
+1946-1991,+++,Signs shuffled,1000,0.9569,0.8283,0.8254,0.8313,0.001
+1946-1991,++-,Signs shuffled,1000,0.0321,0.1601,0.1574,0.1628,0.001
+1946-1991,+--,Signs shuffled,1000,0.0105,0.0113,0.0108,0.0119,0.005
+1946-1991,---,Signs shuffled,1000,0.0005,0.0003,0.0002,0.0004,0.001
+1946-1991,Conflict balanced,Signs shuffled,1000,0.2459,0.0659,0.0631,0.0688,0.001
+1946-1991,Weakly balanced,Signs shuffled,1000,0.9679,0.8399,0.8372,0.8426,0.001
+1946-1991,Number of triangles,Signs shuffled,1000,171475.0,171475.0,171475.0,171475.0,1.0
+1946-1991,Number of ++-,Signs shuffled,1000,5500.0,27460.998,26983.95,27918.3,0.001
+1946-1991,Balanced,Degrees kept,200,0.9674,0.9522,0.9496,0.9549,0.005
+1946-1991,+++,Degrees kept,200,0.9569,0.9423,0.9398,0.9448,0.005
+1946-1991,++-,Degrees kept,200,0.0321,0.0451,0.0425,0.0475,0.005
+1946-1991,+--,Degrees kept,200,0.0105,0.0099,0.0089,0.0108,0.2537
+1946-1991,---,Degrees kept,200,0.0005,0.0027,0.0024,0.0031,0.005
+1946-1991,Conflict balanced,Degrees kept,200,0.2459,0.1797,0.1604,0.1958,0.005
+1946-1991,Weakly balanced,Degrees kept,200,0.9679,0.9549,0.9525,0.9575,0.005
+1946-1991,Number of triangles,Degrees kept,200,171475.0,55361.195,54983.35,55720.5,0.005
+1946-1991,Number of ++-,Degrees kept,200,5500.0,2497.84,2349.55,2640.075,0.005
+1946-1991,Balanced,Regions kept,200,0.9674,0.9621,0.9616,0.9625,0.005
+1946-1991,+++,Regions kept,200,0.9569,0.9529,0.9525,0.9533,0.005
+1946-1991,++-,Regions kept,200,0.0321,0.0367,0.0363,0.0372,0.005
+1946-1991,+--,Regions kept,200,0.0105,0.0092,0.009,0.0094,0.005
+1946-1991,---,Regions kept,200,0.0005,0.0012,0.0011,0.0013,0.005
+1946-1991,Conflict balanced,Regions kept,200,0.2459,0.1997,0.1956,0.2048,0.005
+1946-1991,Weakly balanced,Regions kept,200,0.9679,0.9633,0.9628,0.9637,0.005
+1946-1991,Number of triangles,Regions kept,200,171475.0,161424.125,161287.7,161572.15,0.005
+1946-1991,Number of ++-,Regions kept,200,5500.0,5926.805,5866.875,5998.125,0.005
+1992-2012,Balanced,Signs shuffled,1000,0.9762,0.8831,0.8802,0.8859,0.001
+1992-2012,+++,Signs shuffled,1000,0.9684,0.8772,0.874,0.8803,0.001
+1992-2012,++-,Signs shuffled,1000,0.0234,0.1168,0.114,0.1196,0.001
+1992-2012,+--,Signs shuffled,1000,0.0078,0.0059,0.0054,0.0063,0.001
+1992-2012,---,Signs shuffled,1000,0.0004,0.0001,0.0001,0.0002,0.001
+1992-2012,Conflict balanced,Signs shuffled,1000,0.25,0.0479,0.045,0.0509,0.001
+1992-2012,Weakly balanced,Signs shuffled,1000,0.9766,0.8832,0.8804,0.886,0.001
+1992-2012,Number of triangles,Signs shuffled,1000,187176.0,187176.0,187176.0,187176.0,1.0
+1992-2012,Number of ++-,Signs shuffled,1000,4386.0,21863.471,21337.925,22395.05,0.001
+1992-2012,Balanced,Degrees kept,200,0.9762,0.9713,0.9694,0.9737,0.005
+1992-2012,+++,Degrees kept,200,0.9684,0.9659,0.9641,0.9681,0.0249
+1992-2012,++-,Degrees kept,200,0.0234,0.0277,0.0254,0.0297,0.005
+1992-2012,+--,Degrees kept,200,0.0078,0.0053,0.0045,0.0061,0.005
+1992-2012,---,Degrees kept,200,0.0004,0.001,0.0008,0.0013,0.005
+1992-2012,Conflict balanced,Degrees kept,200,0.25,0.1615,0.1387,0.1856,0.005
+1992-2012,Weakly balanced,Degrees kept,200,0.9766,0.9723,0.9703,0.9746,0.005
+1992-2012,Number of triangles,Degrees kept,200,187176.0,51583.605,51219.0,51893.525,0.005
+1992-2012,Number of ++-,Degrees kept,200,4386.0,1430.55,1304.975,1532.2,0.005
+1992-2012,Balanced,Regions kept,200,0.9762,0.9786,0.9782,0.9791,0.005
+1992-2012,+++,Regions kept,200,0.9684,0.9719,0.9715,0.9723,0.005
+1992-2012,++-,Regions kept,200,0.0234,0.0211,0.0206,0.0215,0.005
+1992-2012,+--,Regions kept,200,0.0078,0.0067,0.0064,0.0069,0.005
+1992-2012,---,Regions kept,200,0.0004,0.0003,0.0003,0.0004,0.3582
+1992-2012,Conflict balanced,Regions kept,200,0.25,0.2401,0.2306,0.2492,0.0398
+1992-2012,Weakly balanced,Regions kept,200,0.9766,0.9789,0.9785,0.9794,0.005
+1992-2012,Number of triangles,Regions kept,200,187176.0,172340.21,172198.975,172478.3,0.005
+1992-2012,Number of ++-,Regions kept,200,4386.0,3630.715,3547.9,3703.1,0.005
+Without Rio Pact,Balanced,Signs shuffled,1000,0.9564,0.7796,0.7765,0.7828,0.001
+Without Rio Pact,+++,Signs shuffled,1000,0.932,0.7549,0.7514,0.7586,0.001
+Without Rio Pact,++-,Signs shuffled,1000,0.0423,0.2193,0.2162,0.2224,0.001
+Without Rio Pact,+--,Signs shuffled,1000,0.0245,0.0247,0.0237,0.0257,0.6933
+Without Rio Pact,---,Signs shuffled,1000,0.0012,0.0011,0.0009,0.0013,0.0719
+Without Rio Pact,Conflict balanced,Signs shuffled,1000,0.3662,0.1011,0.0976,0.1047,0.001
+Without Rio Pact,Weakly balanced,Signs shuffled,1000,0.9577,0.7807,0.7776,0.7838,0.001
+Without Rio Pact,Number of triangles,Signs shuffled,1000,128479.0,128479.0,128479.0,128479.0,1.0
+Without Rio Pact,Number of ++-,Signs shuffled,1000,5439.0,28180.369,27778.6,28568.125,0.001
+Without Rio Pact,Balanced,Degrees kept,200,0.9564,0.9159,0.912,0.9194,0.005
+Without Rio Pact,+++,Degrees kept,200,0.932,0.8923,0.8888,0.8958,0.005
+Without Rio Pact,++-,Degrees kept,200,0.0423,0.0782,0.0748,0.0823,0.005
+Without Rio Pact,+--,Degrees kept,200,0.0245,0.0237,0.0219,0.0256,0.3582
+Without Rio Pact,---,Degrees kept,200,0.0012,0.0058,0.0052,0.0065,0.005
+Without Rio Pact,Conflict balanced,Degrees kept,200,0.3662,0.2324,0.2158,0.2517,0.005
+Without Rio Pact,Weakly balanced,Degrees kept,200,0.9577,0.9218,0.9177,0.9252,0.005
+Without Rio Pact,Number of triangles,Degrees kept,200,128479.0,34930.8,34665.775,35210.225,0.005
+Without Rio Pact,Number of ++-,Degrees kept,200,5439.0,2733.155,2604.95,2874.025,0.005
+Without Arab League,Balanced,Signs shuffled,1000,0.9754,0.841,0.8384,0.8438,0.001
+Without Arab League,+++,Signs shuffled,1000,0.9661,0.8293,0.8264,0.8324,0.001
+Without Arab League,++-,Signs shuffled,1000,0.0241,0.1587,0.1559,0.1613,0.001
+Without Arab League,+--,Signs shuffled,1000,0.0093,0.0117,0.0112,0.0122,0.001
+Without Arab League,---,Signs shuffled,1000,0.0005,0.0003,0.0003,0.0004,0.001
+Without Arab League,Conflict balanced,Signs shuffled,1000,0.2773,0.0685,0.0661,0.0709,0.001
+Without Arab League,Weakly balanced,Signs shuffled,1000,0.9759,0.8413,0.8387,0.8441,0.001
+Without Arab League,Number of triangles,Signs shuffled,1000,305513.0,305513.0,305513.0,305513.0,1.0
+Without Arab League,Number of ++-,Signs shuffled,1000,7366.0,48488.294,47637.925,49269.025,0.001
+Without Arab League,Balanced,Degrees kept,200,0.9754,0.9768,0.9753,0.9781,0.0597
+Without Arab League,+++,Degrees kept,200,0.9661,0.971,0.9696,0.9723,0.005
+Without Arab League,++-,Degrees kept,200,0.0241,0.0214,0.0199,0.0227,0.005
+Without Arab League,+--,Degrees kept,200,0.0093,0.0058,0.0052,0.0063,0.005
+Without Arab League,---,Degrees kept,200,0.0005,0.0018,0.0016,0.002,0.005
+Without Arab League,Conflict balanced,Degrees kept,200,0.2773,0.2132,0.1934,0.2336,0.005
+Without Arab League,Weakly balanced,Degrees kept,200,0.9759,0.9786,0.9773,0.9801,0.005
+Without Arab League,Number of triangles,Degrees kept,200,305513.0,111122.18,110541.425,111702.175,0.005
+Without Arab League,Number of ++-,Degrees kept,200,7366.0,2378.735,2216.85,2521.85,0.005
+Without NATO and WEU,Balanced,Signs shuffled,1000,0.9715,0.8449,0.8426,0.8472,0.001
+Without NATO and WEU,+++,Signs shuffled,1000,0.9664,0.8337,0.8312,0.8363,0.001
+Without NATO and WEU,++-,Signs shuffled,1000,0.028,0.1548,0.1525,0.1571,0.001
+Without NATO and WEU,+--,Signs shuffled,1000,0.0051,0.0112,0.0107,0.0117,0.001
+Without NATO and WEU,---,Signs shuffled,1000,0.0005,0.0003,0.0002,0.0004,0.001
+Without NATO and WEU,Conflict balanced,Signs shuffled,1000,0.1538,0.0673,0.0648,0.0695,0.001
+Without NATO and WEU,Weakly balanced,Signs shuffled,1000,0.972,0.8452,0.8429,0.8475,0.001
+Without NATO and WEU,Number of triangles,Signs shuffled,1000,318285.0,318285.0,318285.0,318285.0,1.0
+Without NATO and WEU,Number of ++-,Signs shuffled,1000,8903.0,49262.323,48533.975,49995.075,0.001
+Without NATO and WEU,Balanced,Degrees kept,200,0.9715,0.9697,0.9681,0.9712,0.0348
+Without NATO and WEU,+++,Degrees kept,200,0.9664,0.9648,0.9631,0.9666,0.0846
+Without NATO and WEU,++-,Degrees kept,200,0.028,0.0283,0.0268,0.0299,0.6866
+Without NATO and WEU,+--,Degrees kept,200,0.0051,0.005,0.0045,0.0055,0.597
+Without NATO and WEU,---,Degrees kept,200,0.0005,0.0019,0.0017,0.0021,0.005
+Without NATO and WEU,Conflict balanced,Degrees kept,200,0.1538,0.1489,0.1344,0.163,0.5274
+Without NATO and WEU,Weakly balanced,Degrees kept,200,0.972,0.9717,0.9701,0.9732,0.6866
+Without NATO and WEU,Number of triangles,Degrees kept,200,318285.0,105221.73,104746.9,105728.275,0.005
+Without NATO and WEU,Number of ++-,Degrees kept,200,8903.0,2980.125,2814.675,3147.3,0.005
+Without ECOWAS,Balanced,Signs shuffled,1000,0.9718,0.8523,0.8502,0.8543,0.001
+Without ECOWAS,+++,Signs shuffled,1000,0.9623,0.8425,0.8402,0.8448,0.001
+Without ECOWAS,++-,Signs shuffled,1000,0.0278,0.1475,0.1454,0.1495,0.001
+Without ECOWAS,+--,Signs shuffled,1000,0.0095,0.0097,0.0094,0.0102,0.2358
+Without ECOWAS,---,Signs shuffled,1000,0.0005,0.0002,0.0002,0.0003,0.001
+Without ECOWAS,Conflict balanced,Signs shuffled,1000,0.2549,0.062,0.0599,0.0641,0.001
+Without ECOWAS,Weakly balanced,Signs shuffled,1000,0.9722,0.8525,0.8505,0.8546,0.001
+Without ECOWAS,Number of triangles,Signs shuffled,1000,340252.0,340252.0,340252.0,340252.0,1.0
+Without ECOWAS,Number of ++-,Signs shuffled,1000,9446.0,50185.002,49481.8,50882.55,0.001
+Without ECOWAS,Balanced,Degrees kept,200,0.9718,0.9633,0.9612,0.9647,0.005
+Without ECOWAS,+++,Degrees kept,200,0.9623,0.9561,0.9542,0.9575,0.005
+Without ECOWAS,++-,Degrees kept,200,0.0278,0.035,0.0335,0.037,0.005
+Without ECOWAS,+--,Degrees kept,200,0.0095,0.0071,0.0066,0.0076,0.005
+Without ECOWAS,---,Degrees kept,200,0.0005,0.0017,0.0015,0.0019,0.005
+Without ECOWAS,Conflict balanced,Degrees kept,200,0.2549,0.1695,0.1548,0.1827,0.005
+Without ECOWAS,Weakly balanced,Degrees kept,200,0.9722,0.965,0.963,0.9665,0.005
+Without ECOWAS,Number of triangles,Degrees kept,200,340252.0,116589.125,116073.925,117130.125,0.005
+Without ECOWAS,Number of ++-,Degrees kept,200,9446.0,4081.03,3901.8,4313.075,0.005
+Without Post-Soviet pacts,Balanced,Signs shuffled,1000,0.9732,0.8599,0.8578,0.8618,0.001
+Without Post-Soviet pacts,+++,Signs shuffled,1000,0.9641,0.8511,0.8488,0.8533,0.001
+Without Post-Soviet pacts,++-,Signs shuffled,1000,0.0263,0.1399,0.138,0.142,0.001
+Without Post-Soviet pacts,+--,Signs shuffled,1000,0.0091,0.0087,0.0084,0.0091,0.046
+Without Post-Soviet pacts,---,Signs shuffled,1000,0.0005,0.0002,0.0002,0.0003,0.001
+Without Post-Soviet pacts,Conflict balanced,Signs shuffled,1000,0.2571,0.0588,0.0567,0.0609,0.001
+Without Post-Soviet pacts,Weakly balanced,Signs shuffled,1000,0.9737,0.8601,0.858,0.862,0.001
+Without Post-Soviet pacts,Number of triangles,Signs shuffled,1000,354318.0,354318.0,354318.0,354318.0,1.0
+Without Post-Soviet pacts,Number of ++-,Signs shuffled,1000,9336.0,49585.614,48879.7,50314.025,0.001
+Without Post-Soviet pacts,Balanced,Degrees kept,200,0.9732,0.9631,0.9616,0.9646,0.005
+Without Post-Soviet pacts,+++,Degrees kept,200,0.9641,0.9557,0.954,0.9573,0.005
+Without Post-Soviet pacts,++-,Degrees kept,200,0.0263,0.035,0.0335,0.0365,0.005
+Without Post-Soviet pacts,+--,Degrees kept,200,0.0091,0.0074,0.0068,0.008,0.005
+Without Post-Soviet pacts,---,Degrees kept,200,0.0005,0.0019,0.0016,0.0021,0.005
+Without Post-Soviet pacts,Conflict balanced,Degrees kept,200,0.2571,0.1749,0.161,0.1893,0.005
+Without Post-Soviet pacts,Weakly balanced,Degrees kept,200,0.9737,0.965,0.9635,0.9665,0.005
+Without Post-Soviet pacts,Number of triangles,Degrees kept,200,354318.0,109062.725,108472.0,109620.525,0.005
+Without Post-Soviet pacts,Number of ++-,Degrees kept,200,9336.0,3819.135,3646.975,3976.0,0.005
+Without Warsaw Pact,Balanced,Signs shuffled,1000,0.972,0.862,0.8601,0.864,0.001
+Without Warsaw Pact,+++,Signs shuffled,1000,0.963,0.8535,0.8514,0.8557,0.001
+Without Warsaw Pact,++-,Signs shuffled,1000,0.0276,0.1378,0.1358,0.1397,0.001
+Without Warsaw Pact,+--,Signs shuffled,1000,0.009,0.0085,0.0082,0.0089,0.008
+Without Warsaw Pact,---,Signs shuffled,1000,0.0004,0.0002,0.0002,0.0002,0.001
+Without Warsaw Pact,Conflict balanced,Signs shuffled,1000,0.2469,0.0582,0.0561,0.0603,0.001
+Without Warsaw Pact,Weakly balanced,Signs shuffled,1000,0.9724,0.8622,0.8603,0.8642,0.001
+Without Warsaw Pact,Number of triangles,Signs shuffled,1000,358129.0,358129.0,358129.0,358129.0,1.0
+Without Warsaw Pact,Number of ++-,Signs shuffled,1000,9872.0,49335.919,48630.925,50040.1,0.001
+Without Warsaw Pact,Balanced,Degrees kept,200,0.972,0.9617,0.9602,0.9635,0.005
+Without Warsaw Pact,+++,Degrees kept,200,0.963,0.954,0.9525,0.9557,0.005
+Without Warsaw Pact,++-,Degrees kept,200,0.0276,0.0364,0.0346,0.038,0.005
+Without Warsaw Pact,+--,Degrees kept,200,0.009,0.0077,0.007,0.0082,0.005
+Without Warsaw Pact,---,Degrees kept,200,0.0004,0.0019,0.0017,0.0021,0.005
+Without Warsaw Pact,Conflict balanced,Degrees kept,200,0.2469,0.1738,0.16,0.1887,0.005
+Without Warsaw Pact,Weakly balanced,Degrees kept,200,0.9724,0.9636,0.962,0.9654,0.005
+Without Warsaw Pact,Number of triangles,Degrees kept,200,358129.0,107218.125,106770.325,107753.125,0.005
+Without Warsaw Pact,Number of ++-,Degrees kept,200,9872.0,3903.225,3704.65,4075.125,0.005
+Without All six,Balanced,Signs shuffled,1000,0.9053,0.6095,0.5993,0.6191,0.001
+Without All six,+++,Signs shuffled,1000,0.8194,0.4816,0.469,0.494,0.001
+Without All six,++-,Signs shuffled,1000,0.0811,0.3713,0.3615,0.3812,0.001
+Without All six,+--,Signs shuffled,1000,0.0859,0.1279,0.1211,0.1351,0.001
+Without All six,---,Signs shuffled,1000,0.0136,0.0191,0.0165,0.0217,0.001
+Without All six,Conflict balanced,Signs shuffled,1000,0.5143,0.2562,0.245,0.2684,0.001
+Without All six,Weakly balanced,Signs shuffled,1000,0.9189,0.6287,0.6188,0.6385,0.001
+Without All six,Number of triangles,Signs shuffled,1000,11747.0,11747.0,11747.0,11747.0,1.0
+Without All six,Number of ++-,Signs shuffled,1000,953.0,4362.2,4245.975,4478.1,0.001
+Without All six,Balanced,Degrees kept,200,0.9053,0.7719,0.7568,0.7865,0.005
+Without All six,+++,Degrees kept,200,0.8194,0.6883,0.6703,0.7048,0.005
+Without All six,++-,Degrees kept,200,0.0811,0.1622,0.1492,0.1769,0.005
+Without All six,+--,Degrees kept,200,0.0859,0.0836,0.0736,0.0931,0.6119
+Without All six,---,Degrees kept,200,0.0136,0.0659,0.0594,0.0721,0.005
+Without All six,Conflict balanced,Degrees kept,200,0.5143,0.3402,0.3059,0.3697,0.005
+Without All six,Weakly balanced,Degrees kept,200,0.9189,0.8378,0.8231,0.8508,0.005
+Without All six,Number of triangles,Degrees kept,200,11747.0,3066.3,2966.975,3165.0,0.005
+Without All six,Number of ++-,Degrees kept,200,953.0,497.335,447.9,548.125,0.005
