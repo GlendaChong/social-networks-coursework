@@ -45,8 +45,11 @@ def shuffle_signs(signs, rng):
     return new_signs + new_signs.T
 
 
-def swap_links(signs, regions, rng):
-    """Models 2 and 3: swap the ends of links that have the same sign and regions."""
+def swap_links(signs, regions, rng, success_shares=None):
+    """Models 2 and 3: swap the ends of links that have the same sign and regions.
+
+    If a list is given as success_shares, the share of tries that succeeded is added to it.
+    """
     signs = signs.astype(int).tolist()  # single cells are faster to read in a list
     links = []
     groups = {}  # links in the same group are allowed to swap ends
@@ -66,6 +69,7 @@ def swap_links(signs, regions, rng):
     first_links = rng.integers(len(links), size=tries).tolist()
     second_links = rng.random(tries).tolist()
     flips = (rng.random(tries) < 0.5).tolist()
+    swaps_made = 0
 
     for i, position, flip in zip(first_links, second_links, flips):
         group = group_of[i]
@@ -85,6 +89,9 @@ def swap_links(signs, regions, rng):
         signs[a][d] = signs[d][a] = signs[c][b] = signs[b][c] = sign
         links[i] = (a, d)
         links[j] = (c, b)
+        swaps_made += 1
+    if success_shares is not None:
+        success_shares.append(swaps_made / tries)
     return np.array(signs)
 
 

@@ -1,0 +1,66 @@
+topic,number,value,out_of
+Size,"Different states, whole network",185.0,
+Size,"Alliance links, whole network",53147.0,
+Size,"Different states, strong network",184.0,
+Size,"Alliance links, strong network",48013.0,
+Size,"Different states, weak network",182.0,
+Size,"Alliance links, weak network",5134.0,
+Size,Disputed pairs also allied in another year,252.0,665
+Regions,Share of alliance links within a region,0.8643,
+Regions,Share of dispute links within a region,0.6701,
+Regions,"Share of pairs of allies in the same region, strong",0.8936,
+Regions,"Share of pairs of allies in the same region, weak",0.6867,
+Regions kept,"Share of alliance links unchanged, whole network",0.8992,
+Regions kept,"Share of dispute links unchanged, whole network",0.6275,
+Regions kept,"Share of swaps that succeed, whole network",0.0562,
+Regions kept,"Share of alliance links unchanged, strong network",0.9178,
+Regions kept,"Share of dispute links unchanged, strong network",0.6284,
+Regions kept,"Share of swaps that succeed, strong network",0.0534,
+Regions kept,"Share of alliance links unchanged, weak network",0.7979,
+Regions kept,"Share of dispute links unchanged, weak network",0.5377,
+Regions kept,"Share of swaps that succeed, weak network",0.2086,
+Years,More ++- triangles than degrees kept,61.0,67
+Years,More ++- triangles than regions kept,33.0,67
+Years,"Strong conflict rate lower, all, 1946-2012",47.0,67
+Years,"Conflict rates equal, all, 1946-2012",1.0,67
+Years,"Strong conflict rate lower, all, 1946-1991",26.0,46
+Years,"Conflict rates equal, all, 1946-1991",1.0,46
+Years,"Strong conflict rate lower, same region, 1946-2012",45.0,67
+Years,"Conflict rates equal, same region, 1946-2012",2.0,67
+Years,"Strong conflict rate lower, same region, 1946-1991",24.0,46
+Years,"Conflict rates equal, same region, 1946-1991",2.0,46
+Years,"Strong conflict rate lower, different regions, 1946-2012",33.0,67
+Years,"Conflict rates equal, different regions, 1946-2012",8.0,67
+Years,"Strong conflict rate lower, different regions, 1946-1991",17.0,46
+Years,"Conflict rates equal, different regions, 1946-1991",7.0,46
+Years,"Strong excess balance higher, all triangles, signs shuffled",6.0,67
+Years,"Strong excess balance higher, conflict triangles, signs shuffled",47.0,62
+Years,"Strong excess balance higher, conflict triangles, signs shuffled, 1946-1991",26.0,41
+Years,"Strong excess balance higher, conflict triangles, signs shuffled, 1992-2012",21.0,21
+Years,"Weak excess balance higher, conflict triangles, signs shuffled, 1965-1974",9.0,10
+Years,"Weak excess balance higher, conflict triangles, signs shuffled, rest of 1946-1991",6.0,31
+Years,"Strong excess balance higher, all triangles, degrees kept",29.0,67
+Years,"Strong excess balance higher, conflict triangles, degrees kept",34.0,62
+Years,"Strong excess balance higher, conflict triangles, degrees kept, 1946-1991",18.0,41
+Years,"Strong excess balance higher, conflict triangles, degrees kept, 1992-2012",16.0,21
+Years,"Weak excess balance higher, conflict triangles, degrees kept, 1965-1974",10.0,10
+Years,"Weak excess balance higher, conflict triangles, degrees kept, rest of 1946-1991",13.0,31
+Later disputes,"Pairs of states, levels, coefficient",-2.5782,
+Later disputes,"Pairs of states, levels, p-value",0.0716,
+Later disputes,"Pairs of states, yearly changes, coefficient",-2.5659,
+Later disputes,"Pairs of states, yearly changes, p-value",0.1894,
+Dates,Dispute records without an exact day,406.0,3945
+Dates,"Conflict rate, strong, longest dates",0.0081,
+Dates,"Conflict rate, strong, shortest dates",0.0081,
+Dates,"Conflict rate, weak, longest dates",0.0221,
+Dates,"Conflict rate, weak, shortest dates",0.0221,
+Camps,Years that split into two camps (1947),1.0,67
+Camps,Disputes between states joined by a chain of alliances,1601.0,3034
+Camps,Share of disputes joined by a chain of alliances,0.5277,
+Yugoslavia,Opponents in 2000,40.0,
+Yugoslavia,Opponents in dispute 4186 alone,38.0,
+Yugoslavia,+-- triangles in 2000 that include it,204.0,227
+Table A3,"Dispute 4156, 2000: Guyana and Suriname, strong allies of Brazil, hostility level",3.0,
+Table A3,"Dispute 4627, 2012: Greece and Turkey, strong allies of USA, hostility level",3.0,
+Table A3,"Dispute 4614, 2012: UK and Spain, strong allies of France, hostility level",3.0,
+Table A3,"Dispute 4688, 2012: Syria and Jordan, weak allies of Oman, hostility level",4.0,
