@@ -21,6 +21,7 @@ SWAPS_PER_LINK = 10
 SEED = 123
 PROCESSES = 4
 RESULTS_FILE = Path(__file__).parent.parent / "results" / "null_models.csv"
+YEARLY_FILE = Path(__file__).parent.parent / "results" / "null_models_yearly.csv"
 
 
 def get_region(code):
@@ -175,5 +176,15 @@ if __name__ == "__main__":
     summary = pd.DataFrame(rows)
     RESULTS_FILE.parent.mkdir(exist_ok=True)
     summary.to_csv(RESULTS_FILE, index=False)
+
+    # Also save the comparison for each year on its own, for the figures.
+    yearly_rows = []
+    for (year, signs, codes), result in zip(tasks, yearly):
+        real = balanced_share(count_triangles(signs))
+        for model in result:
+            shares = np.array([balanced_share(counts) for counts in result[model]])
+            yearly_rows.append({"year": year, **summarise(model, real, shares)})
+    pd.DataFrame(yearly_rows).to_csv(YEARLY_FILE, index=False)
+
     print()
     print_table(summary)
