@@ -2,7 +2,13 @@
 
 Code and results for a UCL COMP0123 coursework project.
 
-## Question and answer
+## Motivation
+
+States form alliances for security, but they also come into conflict with each other. Structural balance theory suggests that these relationships should follow a pattern: the friend of a friend should be a friend, and the enemy of an enemy should be a friend. Real alliances do not always work this way. Greece and Turkey, for example, are both members of NATO but have been in dispute with each other.
+
+A high level of balance does not mean much by itself, because alliances are far more common than disputes.
+
+## Research Question
 
 **Between 1946 and 2012, was the network of alliances and disputes between states more balanced than would be expected by chance?**
 
@@ -43,28 +49,26 @@ Run each script from this folder, in this order. For example:
 python code/load_data.py
 ```
 
-| Script | What it does | Time |
-|---|---|---|
-| `load_data.py` | Loads the alliances and disputes | seconds |
-| `build_network.py` | Builds the network of one year | seconds |
-| `balance.py` | Counts the four types of triangle | 5 seconds |
-| `network_properties.py` | Measures the size and shape of the network | seconds |
-| `null_models.py` | Compares the balance with the three kinds of random network | 35 seconds |
-| `remove_blocs.py` | Repeats the comparison without each large alliance bloc | 2 minutes |
-| `triangle_details.py` | Compares each type of triangle with chance, by period and without each bloc | 4 minutes |
-| `strong_weak.py` | Compares how often the allies of a state are in dispute, for strong and weak alliances | 20 seconds |
-| `strength_details.py` | Compares strong and weak alliances by period, bloc and region | 5 minutes |
-| `later_disputes.py` | Tests whether more balanced years are followed by fewer new disputes | 10 seconds |
-| `robustness.py` | Checks the counting, and repeats the main tests with other settings | 4 minutes |
-| `figures.py` | Draws the four figures | 5 seconds |
+| Script | What it does |
+|---|---|
+| `load_data.py` | Loads the alliances and disputes |
+| `build_network.py` | Builds the network of one year |
+| `balance.py` | Counts the four types of triangle |
+| `network_properties.py` | Measures the size and shape of the network |
+| `null_models.py` | Compares the balance with the three kinds of random network |
+| `remove_blocs.py` | Repeats the comparison without each large alliance bloc |
+| `triangle_details.py` | Compares each type of triangle with chance, by period and without each bloc |
+| `strong_weak.py` | Compares how often the allies of a state are in dispute, for strong and weak alliances |
+| `strength_details.py` | Compares strong and weak alliances by period, bloc and region |
+| `later_disputes.py` | Tests whether more balanced years are followed by fewer new disputes |
+| `robustness.py` | Checks the counting, and repeats the main tests with other settings |
+| `figures.py` | Draws the four figures |
 
-The times were measured on a Mac, with the longer scripts using four processor cores. `robustness.py` and `figures.py` read files that earlier scripts save, so run them last.
-
-The random seed is fixed at 123, so running the scripts again gives the same results.
+`robustness.py` and `figures.py` read files that earlier scripts save, so run them last. The random seed is fixed at 123, so running the scripts again gives the same results.
 
 ## Where each result comes from
 
-All files are in `results`.
+All files are saved in `results`.
 
 | Report | Script | File |
 |---|---|---|
@@ -85,11 +89,3 @@ All files are in `results`.
 | Section 4.3 | `strong_weak.py` | `strong_weak.csv` |
 | Section 4.4 | `later_disputes.py` | `later_disputes.csv` and `later_disputes_yearly.csv` |
 | Section 4.4, other settings | `robustness.py` | `robustness_later_disputes.csv` |
-
-## Use of AI
-
-> **DRAFT: Glenda to check and complete, then delete this line.**
-
-The scripts in this repository and this README were written by Claude, an AI assistant made by Anthropic, at the author's request. They follow the rules of an earlier version of the project's code, which Claude also wrote. Claude ran every script and compared the results with that earlier version. The author made small edits to the wording in some scripts and committed the files.
-
-[Glenda: say which scripts you ran yourself, how you checked them, and who chose the research question and methods.]
