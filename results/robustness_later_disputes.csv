@@ -1,0 +1,11 @@
+check,years,coefficient,standard_error,p_value
+Main test,67,0.008,0.536,0.989
+Errors with 0 lags,67,0.008,0.681,0.991
+Errors with 1 lags,67,0.008,0.634,0.99
+Errors with 2 lags,67,0.008,0.549,0.989
+Errors with 8 lags,67,0.008,0.497,0.988
+Errors with 12 lags,67,0.008,0.492,0.988
+Disputes two years later,67,0.302,0.72,0.677
+Disputes three years later,66,-0.527,0.637,0.411
+Average of the next two years,67,0.155,0.483,0.75
+No control for this year's rate,67,-0.62,0.805,0.444
