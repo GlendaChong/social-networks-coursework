@@ -72,7 +72,49 @@ def draw_triangle_types():
     save(fig, "triangle_types.png")
 
 
-# Figure 2: the network in 1980
+# Figure 2: the same four states in two yearly networks
+
+def draw_yearly_networks(alliances, disputes):
+    # For each state: its code, its place, the place of its name and how the name lines up.
+    states = {
+        "Iran": (630, (0, 0.5), (0, 0.76), "center"),
+        "Iraq": (645, (1.35, 1), (1.35, 1.26), "center"),
+        "Saudi Arabia": (670, (1.35, 0), (1.13, -0.1), "right"),
+        "Jordan": (663, (2.35, 0.5), (2.35, 0.76), "center"),
+    }
+    places = {code: place for code, place, name_place, align in states.values()}
+    dashes = (0, (2.6, 1.4))
+
+    fig, axes = plt.subplots(1, 2, figsize=(5, 1.72))
+    for ax, year in zip(axes, (1958, 1980)):
+        # Keep only the links between these four states.
+        graph = build_network(alliances, disputes, year).subgraph(places)
+        for a, b, sign in graph.edges(data="sign"):
+            line_x = [places[a][0], places[b][0]]
+            line_y = [places[a][1], places[b][1]]
+            if sign == 1:
+                ax.plot(line_x, line_y, color=BLUE, lw=2, zorder=1)
+            else:
+                ax.plot(line_x, line_y, color=RED, lw=2, ls=dashes, zorder=1)
+        for name, (code, (x, y), (name_x, name_y), align) in states.items():
+            ax.scatter(x, y, s=75, color="white", edgecolor=BLACK, lw=1.1, zorder=2)
+            ax.text(name_x, name_y, name, ha=align, va="center", fontsize=7)
+        ax.set_title(f"Network of {year}", fontsize=8, fontweight="bold", pad=3)
+        ax.set(xlim=(-0.45, 2.85), ylim=(-0.25, 1.45))
+        ax.axis("off")
+
+    fig.subplots_adjust(left=0.01, right=0.99, top=0.89, bottom=0.13, wspace=0.1)
+    fig.add_artist(plt.Line2D([0.5, 0.5], [0.17, 0.97], color="#aaaaaa", lw=0.7))
+    legend_lines = [
+        plt.Line2D([], [], color=BLUE, lw=2, label="Alliance"),
+        plt.Line2D([], [], color=RED, lw=2, ls=dashes, label="Dispute"),
+    ]
+    fig.legend(handles=legend_lines, loc="lower center", ncol=2, fontsize=7, frameon=False,
+               handlelength=2.6, borderaxespad=0.1, columnspacing=2.5)
+    save(fig, "yearly_networks.png")
+
+
+# Figure 3: the network in 1980
 
 def place_states(graph, labelled, width, height):
     """Return a position in inches for every state, with space around the labelled ones."""
@@ -180,7 +222,7 @@ def draw_network(alliances, disputes):
     save(fig, "network_and_degrees.png")
 
 
-# Figure 3: balance against chance in every year
+# Figure 4: balance against chance in every year
 
 def draw_balance():
     yearly = pd.read_csv(RESULTS_FOLDER / "null_models_yearly.csv")
@@ -205,7 +247,7 @@ def draw_balance():
     save(fig, "balance_against_chance.png")
 
 
-# Figure 4: balance and later disputes
+# Figure 5: balance and later disputes
 
 def draw_later_disputes():
     table = pd.read_csv(RESULTS_FOLDER / "later_disputes_yearly.csv")
@@ -240,6 +282,7 @@ if __name__ == "__main__":
     alliances = load_alliances()
     disputes = load_disputes()
     draw_triangle_types()
+    draw_yearly_networks(alliances, disputes)
     draw_network(alliances, disputes)
     draw_balance()
     draw_later_disputes()
