@@ -59,16 +59,17 @@ def make_row(test, model):
         "low": round(low, 3),
         "high": round(high, 3),
         "p_value": round(model.pvalues["score"], 3),
+        "r_squared": round(model.rsquared, 3),
     }
 
 
 def print_table(summary):
     """Print the summary as a table."""
-    print(f"{'Test':<18}{'Years':>6}{'Coefficient':>13}{'95% interval':>20}{'p-value':>9}")
-    print("-" * 66)
+    print(f"{'Test':<18}{'Years':>6}{'Coefficient':>13}{'95% interval':>20}{'p-value':>9}{'R²':>8}")
+    print("-" * 74)
     for i, row in summary.iterrows():
         interval = f"{row['low']:.3f} to {row['high']:.3f}"
-        print(f"{row['test']:<18}{row['years']:>6}{row['coefficient']:>13.3f}{interval:>20}{row['p_value']:>9.3f}")
+        print(f"{row['test']:<18}{row['years']:>6}{row['coefficient']:>13.3f}{interval:>20}{row['p_value']:>9.3f}{row['r_squared']:>8.3f}")
 
 
 if __name__ == "__main__":
