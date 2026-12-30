@@ -1,0 +1,22 @@
+rule,measure,model,runs,real,random_mean,random_low,random_high,p_value
+Dispute replaces alliance,Balanced,Signs shuffled,1000.0,0.972,0.8623,0.8604,0.8642,0.001
+Dispute replaces alliance,Number of ++-,Signs shuffled,1000.0,9886.0,49324.469,48631.85,49990.225,0.001
+Dispute replaces alliance,Balanced,Degrees kept,200.0,0.972,0.9614,0.96,0.9632,0.005
+Dispute replaces alliance,Number of ++-,Degrees kept,200.0,9886.0,3928.39,3746.55,4097.1,0.005
+Dispute replaces alliance,Balanced,Regions kept,200.0,0.972,0.9706,0.9703,0.9709,0.005
+Dispute replaces alliance,Number of ++-,Regions kept,200.0,9886.0,9557.52,9456.925,9659.1,0.005
+Alliance replaces dispute,Balanced,Signs shuffled,1000.0,0.998,0.896,0.8943,0.8977,0.001
+Alliance replaces dispute,Number of ++-,Signs shuffled,1000.0,632.0,37273.946,36639.85,37883.425,0.001
+Alliance replaces dispute,Balanced,Degrees kept,200.0,0.998,0.9781,0.9769,0.9796,0.005
+Alliance replaces dispute,Number of ++-,Degrees kept,200.0,632.0,2174.41,2026.95,2305.075,0.005
+Alliance replaces dispute,Balanced,Regions kept,200.0,0.998,0.9947,0.9945,0.9949,0.005
+Alliance replaces dispute,Number of ++-,Regions kept,200.0,632.0,1593.42,1538.975,1652.1,0.005
+Pairs with both left out,Balanced,Signs shuffled,1000.0,0.9986,0.8949,0.893,0.8968,0.001
+Pairs with both left out,Number of ++-,Signs shuffled,1000.0,418.0,36599.548,35922.7,37253.15,0.001
+Pairs with both left out,Balanced,Degrees kept,200.0,0.9986,0.9799,0.9787,0.981,0.005
+Pairs with both left out,Number of ++-,Degrees kept,200.0,418.0,1939.865,1816.975,2068.225,0.005
+Pairs with both left out,Balanced,Regions kept,200.0,0.9986,0.9949,0.9946,0.9951,0.005
+Pairs with both left out,Number of ++-,Regions kept,200.0,418.0,1456.265,1389.9,1536.05,0.005
+Dispute replaces alliance,Dispute links,,,3034.0,,,,
+Dispute replaces alliance,Dispute links between allies,,,763.0,,,,
+Dispute replaces alliance,Number of ++- from those links,,,9468.0,,,,

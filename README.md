@@ -62,6 +62,7 @@ python code/load_data.py
 | `strength_details.py` | Compares strong and weak alliances by period, bloc and region |
 | `later_disputes.py` | Tests whether more balanced years are followed by fewer new disputes |
 | `robustness.py` | Checks the counting, and repeats the main tests with other settings |
+| `dispute_rule.py` | Repeats the main comparison with other rules for pairs that are both allied and in dispute |
 | `other_numbers.py` | Works out the other numbers quoted in the report |
 | `figures.py` | Draws the six figures |
 
