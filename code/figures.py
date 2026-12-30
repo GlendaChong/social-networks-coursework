@@ -172,22 +172,6 @@ def place_states(graph, labelled, width, height):
     return dict(zip(graph, places))
 
 
-def draw_degrees(ax, alliances, disputes):
-    """Draw the share of states that have at least k links, for three years."""
-    for year, color, marker in ((1980, BLUE, "o"), (2000, ORANGE, "s"), (2012, PURPLE, "^")):
-        graph = build_network(alliances, disputes, year)
-        degrees = np.array([degree for state, degree in graph.degree()])
-        links = np.unique(degrees)
-        shares = [(degrees >= k).mean() for k in links]
-        ax.plot(links, shares, color=color, marker=marker, ms=2.5, lw=1.1, label=year)
-    tidy_axes(ax)
-    ax.set(xscale="log", yscale="log")
-    ax.set_xlabel("Number of links k", fontsize=8.5, labelpad=1)
-    ax.set_title("Share of states with\nat least k links", fontsize=8.5, loc="left")
-    ax.tick_params(labelsize=8)
-    ax.legend(frameon=False, fontsize=8, loc="lower left")
-
-
 def draw_network(alliances, disputes):
     width, height = 6.5, 4.7
     network = build_network(alliances, disputes, 1980)
@@ -214,15 +198,36 @@ def draw_network(alliances, disputes):
     ax.plot([], [], color=BLUE, lw=1.5, label="Alliance")
     ax.plot([], [], color=RED, lw=1.8, label="Dispute")
     ax.plot([], [], "o", color="#7d7d7d", ms=4, label="State with no dispute")
-    ax.legend(frameon=False, fontsize=9, loc="upper left")
+    ax.legend(frameon=False, fontsize=9, loc="upper right", bbox_to_anchor=(0.99, 0.93), labelspacing=0.8)
     ax.set(xlim=(-0.2, width - 0.2), ylim=(-0.2, height - 0.2))
     ax.axis("off")
 
-    draw_degrees(fig.add_axes([0.745, 0.60, 0.245, 0.31]), alliances, disputes)
-    save(fig, "network_and_degrees.png")
+    save(fig, "network_1980.png")
 
 
-# Figure 4: balance against chance in every year
+# Figure 4: how many links states have in three years
+
+def draw_degrees(alliances, disputes):
+    fig, ax = plt.subplots(figsize=(6.5, 2.7))
+    for year, color, marker in ((1980, BLUE, "o"), (2000, ORANGE, "s"), (2012, PURPLE, "^")):
+        graph = build_network(alliances, disputes, year)
+        degrees = np.array([degree for state, degree in graph.degree()])
+        links = np.unique(degrees)
+        shares = [(degrees >= k).mean() for k in links]
+        ax.plot(links, shares, color=color, marker=marker, ms=3.5, lw=1.3, label=year)
+    tidy_axes(ax)
+    ax.set(xscale="log", yscale="log")
+    # Write the ticks as ordinary numbers instead of powers of 10.
+    ax.set_xticks([1, 2, 5, 10, 20, 50], ["1", "2", "5", "10", "20", "50"])
+    ax.set_yticks([0.01, 0.1, 1], ["1%", "10%", "100%"])
+    ax.set_xlabel("Number of links, k", fontsize=9)
+    ax.set_ylabel("States with at least k links", fontsize=9)
+    ax.legend(frameon=False, fontsize=9, loc="lower left")
+    fig.tight_layout()
+    save(fig, "degree_distribution.png")
+
+
+# Figure 5: balance against chance in every year
 
 def draw_balance():
     yearly = pd.read_csv(RESULTS_FOLDER / "null_models_yearly.csv")
@@ -230,8 +235,8 @@ def draw_balance():
 
     real = yearly[yearly["model"] == "Signs shuffled"]  # the real share is the same for every model
     ax.plot(real["year"], 100 * real["real_share"], color=BLUE, lw=2, zorder=3, label="Observed")
-    for model, color, label in (("Degrees kept", ORANGE, "Expected, degrees kept"),
-                                ("Signs shuffled", GREY, "Expected, signs shuffled")):
+    for model, color, label in (("Signs shuffled", GREY, "Null model 1: signs shuffled"),
+                                ("Degrees kept", ORANGE, "Null model 2: degrees kept")):
         rows = yearly[yearly["model"] == model]
         ax.fill_between(rows["year"], 100 * rows["random_low"], 100 * rows["random_high"],
                         color=color, alpha=0.25, lw=0)
@@ -241,17 +246,17 @@ def draw_balance():
     ax.set(xlim=(1945, 2013), ylim=(65, 101))
     ax.set_ylabel("Balanced triangles (%)", fontsize=9)
     tidy_axes(ax)
-    # A narrow legend stays clear of the dashed line.
-    ax.legend(frameon=False, fontsize=8, loc="lower right", handlelength=1.3, borderaxespad=0.1)
+    # The legend goes above the plot, so that it stays clear of the lines.
+    ax.legend(frameon=False, fontsize=8, loc="lower center", bbox_to_anchor=(0.5, 1), ncol=3)
     fig.tight_layout()
     save(fig, "balance_against_chance.png")
 
 
-# Figure 5: balance and later disputes
+# Figure 6: balance and later disputes
 
 def draw_later_disputes():
     table = pd.read_csv(RESULTS_FOLDER / "later_disputes_yearly.csv")
-    fig = plt.figure(figsize=(6.5, 2.7))
+    fig = plt.figure(figsize=(6.5, 2.84))
     grid = fig.add_gridspec(2, 2, width_ratios=[1.45, 1])
     top = fig.add_subplot(grid[0, 0])
     bottom = fig.add_subplot(grid[1, 0])
@@ -267,7 +272,7 @@ def draw_later_disputes():
 
     right.scatter(table["score"], table["next_rate"], s=16, color=BLACK, alpha=0.75,
                   edgecolor="white", lw=0.5)
-    right.set_title("New disputes in the next year", fontsize=9, loc="left")
+    right.set_title("New disputes in the next year,\nper 100 states", fontsize=9, loc="left")
     right.set_xlabel("Balance score", fontsize=9)
     right.set(ylim=(0, 42))
 
@@ -284,5 +289,6 @@ if __name__ == "__main__":
     draw_triangle_types()
     draw_yearly_networks(alliances, disputes)
     draw_network(alliances, disputes)
+    draw_degrees(alliances, disputes)
     draw_balance()
     draw_later_disputes()

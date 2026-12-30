@@ -63,7 +63,7 @@ python code/load_data.py
 | `later_disputes.py` | Tests whether more balanced years are followed by fewer new disputes |
 | `robustness.py` | Checks the counting, and repeats the main tests with other settings |
 | `other_numbers.py` | Works out the other numbers quoted in the report |
-| `figures.py` | Draws the five figures |
+| `figures.py` | Draws the six figures |
 
 `robustness.py`, `other_numbers.py` and `figures.py` read files that earlier scripts save, so run them last. The random seed is fixed at 123, so running the scripts again gives the same results.
 
@@ -74,16 +74,17 @@ All files are saved in `results`.
 | Report | Script | File |
 |---|---|---|
 | Table 1 | `network_properties.py` | `network_properties.csv` |
-| Tables 2 and 3 | `triangle_details.py` | `triangle_details.csv` |
-| Table 4 | `strength_details.py` | `strength_balance.csv` and `strength_conflict_rates.csv` |
+| Tables 2, 3 and 4 | `triangle_details.py` | `triangle_details.csv` |
+| Table 5 | `strength_details.py` | `strength_balance.csv` and `strength_conflict_rates.csv` |
 | Tables A1 and A2 | `strength_details.py` | `strength_conflict_rates.csv` |
 | Table A3, checked against the data | `other_numbers.py` | `other_numbers.csv` |
 | Tables A4 and A5 | `strength_details.py` | `strength_balance.csv` |
 | Figure 1 | `figures.py` | `triangle_types.png` |
 | Figure 2 | `figures.py` | `yearly_networks.png` |
-| Figure 3 | `figures.py` | `network_and_degrees.png` |
-| Figure 4 | `figures.py` | `balance_against_chance.png` |
-| Figure 5 | `figures.py` | `later_disputes.png` |
+| Figure 3 | `figures.py` | `network_1980.png` |
+| Figure 4 | `figures.py` | `degree_distribution.png` |
+| Figure 5 | `figures.py` | `balance_against_chance.png` |
+| Figure 6 | `figures.py` | `later_disputes.png` |
 | Section 3.7, counting checks | `robustness.py` | printed on the screen only |
 | Section 4.1, main result | `null_models.py` | `null_models.csv` and `null_models_yearly.csv` |
 | Section 4.2, blocs removed | `remove_blocs.py` | `remove_blocs.csv` |
