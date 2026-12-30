@@ -1,4 +1,4 @@
-"""Compare each type of triangle with chance, by period and without blocs (Tables 2 and 3)."""
+"""Compare each type of triangle with chance, by period and without blocs (Tables 2, 3 and 4)."""
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -35,6 +35,7 @@ def get_measures(counts):
         "Weakly balanced": 1 - ppm / total,  # also accepts ---
         "Number of triangles": total,
         "Number of ++-": ppm,
+        "Number of +++": ppp,
     }
 
 
@@ -52,8 +53,8 @@ def compare(group, yearly, years):
     return rows
 
 
-def print_table_2(table):
-    """Print every measure for all years."""
+def print_all_years(table):
+    """Print every measure for all years (Tables 2 and 3)."""
     rows = table[table["group"] == "1946-2012"]
     print("All years, 1946-2012 (the random columns are averages)")
     print(f"{'Measure':<22}{'Real':>10}" + "".join(f"{model:>16}" for model in MODELS))
@@ -65,8 +66,8 @@ def print_table_2(table):
               + "".join(f"{mean:>16{style}}" for mean in values["random_mean"]))
 
 
-def print_table_3(table, measure):
-    """Print one measure for each period and with each bloc removed."""
+def print_groups(table, measure):
+    """Print one measure for each period and with each bloc removed (Table 4)."""
     rows = table[table["measure"] == measure]
     print(f"{measure} triangles (p-values in brackets)")
     print(f"{'':<27}{'Real':>7}" + "".join(f"{model:>17}" for model in MODELS))
@@ -111,8 +112,8 @@ if __name__ == "__main__":
     table = pd.DataFrame(rows)
     table.to_csv(RESULTS_FILE, index=False)
     print()
-    print_table_2(table)
+    print_all_years(table)
     print()
-    print_table_3(table, "Balanced")
+    print_groups(table, "Balanced")
     print()
-    print_table_3(table, "Conflict balanced")
+    print_groups(table, "Conflict balanced")
