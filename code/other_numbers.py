@@ -19,7 +19,7 @@ from triangle_details import get_measures
 RESULTS_FOLDER = Path(__file__).parent.parent / "results"
 YUGOSLAVIA = 345
 
-# Table A3: dispute number, year, the two states, a state allied with both, and the strength.
+# Table B1: dispute number, year, the two states, a state allied with both, and the strength.
 EXAMPLES = [
     (4156, 2000, "Guyana", 110, "Suriname", 115, "Brazil", 140, "strong"),
     (4627, 2012, "Greece", 350, "Turkey", 640, "USA", 2, "strong"),
@@ -122,7 +122,7 @@ def get_yugoslavia(graph, disputes):
 
 
 def get_examples(networks, disputes):
-    """Check the four disputes in Table A3 and return how far each one went."""
+    """Check the four disputes in Table B1 and return how far each one went."""
     rows = []
     for number, year, name_a, a, name_b, b, name_ally, ally, strength in EXAMPLES:
         records = disputes[disputes["dispnum"] == number]
@@ -131,7 +131,7 @@ def get_examples(networks, disputes):
         if set(records["ccode"]) != {a, b} or signs != [-1, 1, 1]:
             raise ValueError(f"Dispute {number} doesn't match the network")
         label = f"Dispute {number}, {year}: {name_a} and {name_b}, {strength} allies of {name_ally}, hostility level"
-        rows.append(make_row("Table A3", label, records["hostlev"].max()))
+        rows.append(make_row("Table B1", label, records["hostlev"].max()))
     return rows
 
 

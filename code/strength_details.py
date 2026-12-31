@@ -1,4 +1,4 @@
-"""Compare strong and weak alliances in more detail (Tables 5, A1, A2, A4 and A5)."""
+"""Compare strong and weak alliances in more detail (Tables 5, A1, A2, C1 and C2)."""
 from multiprocessing import Pool
 from pathlib import Path
 

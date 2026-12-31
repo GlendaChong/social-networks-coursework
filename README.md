@@ -78,8 +78,9 @@ All files are saved in `results`.
 | Tables 2, 3 and 4 | `triangle_details.py` | `triangle_details.csv` |
 | Table 5 | `strength_details.py` | `strength_balance.csv` and `strength_conflict_rates.csv` |
 | Tables A1 and A2 | `strength_details.py` | `strength_conflict_rates.csv` |
-| Table A3, checked against the data | `other_numbers.py` | `other_numbers.csv` |
-| Tables A4 and A5 | `strength_details.py` | `strength_balance.csv` |
+| Table B1, checked against the data | `other_numbers.py` | `other_numbers.csv` |
+| Tables C1 and C2 | `strength_details.py` | `strength_balance.csv` |
+| Table D1 | `later_disputes.py` | `later_disputes.csv` |
 | Figure 1 | `figures.py` | `triangle_types.png` |
 | Figure 2 | `figures.py` | `yearly_networks.png` |
 | Figure 3 | `figures.py` | `network_1980.png` |
@@ -93,4 +94,5 @@ All files are saved in `results`.
 | Section 4.3 | `strong_weak.py` | `strong_weak.csv` |
 | Section 4.4 | `later_disputes.py` | `later_disputes.csv` and `later_disputes_yearly.csv` |
 | Section 4.4, other settings | `robustness.py` | `robustness_later_disputes.csv` |
+| Section 6.2, other rules for allies in dispute | `dispute_rule.py` | `dispute_rule.csv` |
 | Other numbers in the text | `other_numbers.py` | `other_numbers.csv` |
